@@ -1,0 +1,72 @@
+[
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalA/departments.csv",
+        "FileName": "departments.csv",
+        "DatabaseName": "hs-hosp-a-sqldb",
+        "TableName": "Departments"
+    },
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalA/providers.csv",
+        "FileName": "providers.csv",
+        "DatabaseName": "hs-hosp-a-sqldb",
+        "TableName": "Providers"
+    },
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalA/encounters.csv",
+        "FileName": "encounters.csv",
+        "DatabaseName": "hs-hosp-a-sqldb",
+        "TableName": "Encounters"
+    },
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalA/patients.csv",
+        "FileName": "patients.csv",
+        "DatabaseName": "hs-hosp-a-sqldb",
+        "TableName": "Patients"
+    },
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalA/transactions.csv",
+        "FileName": "transactions.csv",
+        "DatabaseName": "hs-hosp-a-sqldb",
+        "TableName": "Transactions"
+    },
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalB/departments.csv",
+        "FileName": "departments.csv",
+        "DatabaseName": "hs-hosp-b-sqldb",
+        "TableName": "Departments"
+    },
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalB/providers.csv",
+        "FileName": "providers.csv",
+        "DatabaseName": "hs-hosp-b-sqldb",
+        "TableName": "Providers"
+    },
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalB/encounters.csv",
+        "FileName": "encounters.csv",
+        "DatabaseName": "hs-hosp-b-sqldb",
+        "TableName": "Encounters"
+    },
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalB/patients.csv",
+        "FileName": "patients.csv",
+        "DatabaseName": "hs-hosp-b-sqldb",
+        "TableName": "Patients"
+    },
+    {
+        "Container": "raw-data-for-sql-database",
+        "FilePath": "HospitalB/transactions.csv",
+        "FileName": "transactions.csv",
+        "DatabaseName": "hs-hosp-b-sqldb",
+        "TableName": "Transactions"
+    }
+]

@@ -1,0 +1,6 @@
+selected resource name:		load_emr_to_bronze
+selected resource type:		pipeline
+factory name:			hs-emr-adf
+factory location:		eastus
+subscription id:		e090eb23-b3ef-4094-884d-38fdf1748e0d
+time of download (UTC):		Mon, 22 Sep 2025 13:09:37 GMT
